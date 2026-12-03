@@ -73,7 +73,7 @@
 <p>
   <a href="https://github.com/bytedance/deer-flow"><img align="left" src="https://github.com/bytedance.png?size=64" width="36" height="36" alt="bytedance/deer-flow logo" /></a>
   <a href="https://github.com/bytedance/deer-flow/pulls?q=is%3Apr+is%3Amerged+author%3AJun516"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Jun516/Jun516/main/assets/contribution-stats/bytedance__deer-flow__merged__dark.svg?v=2"><img align="right" src="https://raw.githubusercontent.com/Jun516/Jun516/main/assets/contribution-stats/bytedance__deer-flow__merged__light.svg?v=2" width="156" height="48" alt="5 merged PRs" /></picture></a>
-  <a href="https://github.com/bytedance/deer-flow"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Jun516/Jun516/main/assets/contribution-stats/bytedance__deer-flow__stars__dark.svg?v=2"><img align="right" src="https://raw.githubusercontent.com/Jun516/Jun516/main/assets/contribution-stats/bytedance__deer-flow__stars__light.svg?v=2" width="144" height="48" alt="86.0k stars" /></picture></a>
+  <a href="https://github.com/bytedance/deer-flow"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Jun516/Jun516/main/assets/contribution-stats/bytedance__deer-flow__stars__dark.svg?v=2"><img align="right" src="https://raw.githubusercontent.com/Jun516/Jun516/main/assets/contribution-stats/bytedance__deer-flow__stars__light.svg?v=2" width="144" height="48" alt="86.1k stars" /></picture></a>
   <a href="https://github.com/bytedance/deer-flow"><strong>bytedance/deer-flow</strong></a><br />
   <sub>Python · An open-source long-horizon SuperAgent harness that researches, codes, and cre…</sub>
 </p>
@@ -93,7 +93,7 @@
 <p>
   <a href="https://github.com/xerj-org/xerj"><img align="left" src="https://github.com/xerj-org.png?size=64" width="36" height="36" alt="xerj-org/xerj logo" /></a>
   <a href="https://github.com/xerj-org/xerj/pulls?q=is%3Apr+is%3Amerged+author%3AJun516"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Jun516/Jun516/main/assets/contribution-stats/xerj-org__xerj__merged__dark.svg?v=2"><img align="right" src="https://raw.githubusercontent.com/Jun516/Jun516/main/assets/contribution-stats/xerj-org__xerj__merged__light.svg?v=2" width="156" height="48" alt="6 merged PRs" /></picture></a>
-  <a href="https://github.com/xerj-org/xerj"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Jun516/Jun516/main/assets/contribution-stats/xerj-org__xerj__stars__dark.svg?v=2"><img align="right" src="https://raw.githubusercontent.com/Jun516/Jun516/main/assets/contribution-stats/xerj-org__xerj__stars__light.svg?v=2" width="144" height="48" alt="23.2k stars" /></picture></a>
+  <a href="https://github.com/xerj-org/xerj"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Jun516/Jun516/main/assets/contribution-stats/xerj-org__xerj__stars__dark.svg?v=2"><img align="right" src="https://raw.githubusercontent.com/Jun516/Jun516/main/assets/contribution-stats/xerj-org__xerj__stars__light.svg?v=2" width="144" height="48" alt="23.4k stars" /></picture></a>
   <a href="https://github.com/xerj-org/xerj"><strong>xerj-org/xerj</strong></a><br />
   <sub>Rust · AI search engine and MCP server for bots and agents. One Rust binary indexes c…</sub>
 </p>
@@ -124,7 +124,7 @@
 <p>
   <a href="https://github.com/NevaMind-AI/memU"><img align="left" src="https://github.com/NevaMind-AI.png?size=64" width="36" height="36" alt="NevaMind-AI/memU logo" /></a>
   <a href="https://github.com/NevaMind-AI/memU/pulls?q=is%3Apr+is%3Amerged+author%3AJun516"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Jun516/Jun516/main/assets/contribution-stats/NevaMind-AI__memU__merged__dark.svg?v=2"><img align="right" src="https://raw.githubusercontent.com/Jun516/Jun516/main/assets/contribution-stats/NevaMind-AI__memU__merged__light.svg?v=2" width="156" height="48" alt="4 merged PRs" /></picture></a>
-  <a href="https://github.com/NevaMind-AI/memU"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Jun516/Jun516/main/assets/contribution-stats/NevaMind-AI__memU__stars__dark.svg?v=2"><img align="right" src="https://raw.githubusercontent.com/Jun516/Jun516/main/assets/contribution-stats/NevaMind-AI__memU__stars__light.svg?v=2" width="144" height="48" alt="14.6k stars" /></picture></a>
+  <a href="https://github.com/NevaMind-AI/memU"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Jun516/Jun516/main/assets/contribution-stats/NevaMind-AI__memU__stars__dark.svg?v=2"><img align="right" src="https://raw.githubusercontent.com/Jun516/Jun516/main/assets/contribution-stats/NevaMind-AI__memU__stars__light.svg?v=2" width="144" height="48" alt="14.7k stars" /></picture></a>
   <a href="https://github.com/NevaMind-AI/memU"><strong>NevaMind-AI/memU</strong></a><br />
   <sub>Python · Personal memory across agents</sub>
 </p>
