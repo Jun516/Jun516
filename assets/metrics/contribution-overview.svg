@@ -7,11 +7,11 @@
  <text x="27" y="73" font-size="14" font-family="Arial, sans-serif"
        fill="#59636E">Last year · GitHub contributionsCollection</text>
  <text x="27" y="164" font-size="44" font-weight="700"
-       font-family="Arial, sans-serif" fill="#1F883D">423</text>
+       font-family="Arial, sans-serif" fill="#1F883D">430</text>
  <text x="27" y="186" font-size="14" font-family="Arial, sans-serif"
        fill="#59636E">Recorded contributions by type</text>
  <text x="27" y="232" font-size="13" font-family="Arial, sans-serif"
-       fill="#59636E">Commits: 354   PRs: 62</text>
+       fill="#59636E">Commits: 354   PRs: 69</text>
  <text x="27" y="255" font-size="13" font-family="Arial, sans-serif"
        fill="#59636E">Issues: 6   Reviews: 1</text>
  <text x="27" y="325" font-size="11" font-family="Arial, sans-serif"
@@ -20,11 +20,11 @@
  <line x1="523" y1="81" x2="523" y2="305" stroke="#D0D7DE"/>
  <circle cx="523" cy="193" r="99" fill="none" stroke="#D0D7DE" stroke-dasharray="4 5"/>
  <circle cx="523" cy="193" r="49" fill="none" stroke="#EAECEF" stroke-dasharray="4 5"/>
- <polygon points="440.1,193.0 523.0,207.5 524.4,193.0 523.0,192.8" fill="#2DA44E" fill-opacity=".18"
+ <polygon points="441.5,193.0 523.0,208.9 524.4,193.0 523.0,192.8" fill="#2DA44E" fill-opacity=".18"
           stroke="#1F883D" stroke-width="2.6" stroke-linejoin="round"/>
- <circle cx="440.1" cy="193.0" r="4" fill="#1F883D"/><circle cx="523.0" cy="207.5" r="4" fill="#1F883D"/><circle cx="524.4" cy="193.0" r="4" fill="#1F883D"/><circle cx="523.0" cy="192.8" r="4" fill="#1F883D"/>
- <text x="347" y="205" text-anchor="end" font-size="14" fill="#59636E">Commits 84% (354)</text>
-<text x="523" y="342" text-anchor="middle" font-size="14" fill="#59636E">Pull requests 15% (62)</text>
+ <circle cx="441.5" cy="193.0" r="4" fill="#1F883D"/><circle cx="523.0" cy="208.9" r="4" fill="#1F883D"/><circle cx="524.4" cy="193.0" r="4" fill="#1F883D"/><circle cx="523.0" cy="192.8" r="4" fill="#1F883D"/>
+ <text x="347" y="205" text-anchor="end" font-size="14" fill="#59636E">Commits 82% (354)</text>
+<text x="523" y="342" text-anchor="middle" font-size="14" fill="#59636E">Pull requests 16% (69)</text>
 <text x="700" y="205" text-anchor="start" font-size="14" fill="#59636E">Issues 1% (6)</text>
 <text x="523" y="65" text-anchor="middle" font-size="14" fill="#59636E">Code reviews 0% (1)</text>
 </svg>
