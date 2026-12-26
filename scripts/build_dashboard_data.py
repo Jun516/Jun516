@@ -164,13 +164,20 @@ def build(token: str) -> dict:
 
 
 def main() -> int:
+    # Keep this import local so the selector tests can load this file by path.
+    if __package__:
+        from .doodle_calendar import render_calendar
+    else:
+        from doodle_calendar import render_calendar
+
     token = os.getenv("GITHUB_TOKEN", "")
     if not token:
         print("GITHUB_TOKEN is required. Refusing to generate invented data.", file=sys.stderr)
         return 2
     try:
         data = build(token)
-    except (ApiError, KeyError) as exc:
+        calendar = render_calendar(data)
+    except (ApiError, KeyError, ValueError) as exc:
         print(f"Data generation failed; existing data left intact: {exc}", file=sys.stderr)
         return 1
     OUT.parent.mkdir(parents=True, exist_ok=True)
@@ -178,6 +185,9 @@ def main() -> int:
     tmp = OUT.with_suffix(".json.tmp")
     tmp.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     tmp.replace(OUT)
+    image = OUT.parent.parent / "doodle" / "calendar.svg"
+    image.parent.mkdir(parents=True, exist_ok=True)
+    image.write_text(calendar, encoding="utf-8")
     counts = {state: sum(p["state"] == state for p in data["prs"]) for state in STATES}
     print(f"Generated {len(data['prs'])} authored PRs, {len(data['calendar'])} contribution days: {counts}")
     return 0

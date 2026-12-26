@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Qiu 的开源涂鸦本。翻阅 AI Agent 开发手记，体验个人项目，也可以画几笔。">
+<meta name="theme-color" content="#fffcf3">
+<title>Qiu’s Sketchbook · Jun516</title>
+<link rel="icon" href="./assets/favicon.svg">
+<link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+<header><div class="wrap headinner">
+ <a class="brand" href="#home" aria-label="Jun516">
+  <svg viewBox="0 0 64 64" aria-hidden="true"><path fill="#ffcf33" stroke="#191815" stroke-width="3.5" stroke-linejoin="round" d="M31 4Q34-2 38 7L44 20 59 22Q65 23 59 28L48 39 51 56Q51 61 45 58L31 50 15 59Q10 61 12 53L15 39 3 28Q-2 23 5 22L22 20Z"/><g fill="#191815"><ellipse cx="25" cy="28" rx="2.1" ry="4"/><ellipse cx="38" cy="27" rx="2.1" ry="4"/></g><path d="M23 36Q32 46 41 34" stroke="#191815" stroke-width="3" stroke-linecap="round" fill="none"/></svg>
+  Jun516
+ </a>
+ <nav class="navlinks" aria-label="页面导航"></nav><div class="tools">
+ <button type="button" class="mini" id="english">EN</button>
+ <button type="button" class="mini" id="theme"></button>
+ <a href="https://github.com/Jun516" target="_blank" rel="noopener noreferrer" class="github" aria-label="GitHub"></a>
+ </div>
+ <svg class="edge" preserveAspectRatio="none" viewBox="0 0 1100 6" aria-hidden="true"><path d="M1 3Q122 1 291 2T581 2Q729 4.6 810 3T1098 2" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg>
+</div></header>
+<main class="wrap" id="main"></main>
+<footer class="wrap footer"></footer>
+<dialog id="reader" aria-labelledby="reader-title"></dialog>
+<dialog id="desk" aria-labelledby="desk-title">
+ <div class="deskbar"><h2 id="desk-title"></h2><button type="button" class="close" autofocus></button></div>
+ <canvas id="pad" width="1400" height="800"></canvas>
+ <div class="board-actions"><div class="swatches"></div><div class="edits"></div><button type="button" id="save" class="ink-btn primary"></button></div>
+</dialog>
+<noscript>请启用 JavaScript 体验涂鸦本。Please enable JavaScript to visit Qiu’s sketchbook.</noscript>
+<script type="module" src="./app.mjs"></script>
+</body>
+</html>
