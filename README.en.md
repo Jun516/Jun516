@@ -1,70 +1,38 @@
-<p align="center">
-  <a href="./README.md"><img src="https://img.shields.io/badge/%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-%E5%88%87%E6%8D%A2-64748B?style=flat-square" alt="切换到简体中文" /></a>
-  <a href="./README.en.md"><img src="https://img.shields.io/badge/English-Current-2563EB?style=flat-square" alt="English (current)" /></a>
-</p>
-<div align="center">
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=42&duration=3200&pause=1100&color=E6EDF3&center=true&vCenter=true&repeat=true&width=850&height=104&lines=Hi%2C+I%27m+Qiu;Building+AI+Agents;Contributing+to+Open+Source" />
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=42&duration=3200&pause=1100&color=24292F&center=true&vCenter=true&repeat=true&width=850&height=104&lines=Hi%2C+I%27m+Qiu;Building+AI+Agents;Contributing+to+Open+Source" width="850" alt="Animated introduction: Hi, I'm Qiu · Building AI Agents · Contributing to Open Source" />
-  </picture>
-</p>
-<p><strong>AI Agents · Open Source · Developer Tools</strong></p>
-<p>Learning software engineering through real projects: investigating issues, reproducing bugs, writing tests, and improving code.</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/AI_Agents-475569?style=flat-square" alt="AI Agents" />
-</p>
-<p align="center">
-  <a href="https://hub.xerj.org/contributors/Jun516"><img src="https://hub.xerj.org/contributors/Jun516/badge.svg" alt="XERJ Corpus Hub contributor" /></a>
-</p>
-<p><a href="#about-me">About me</a> · <a href="#github-activity">GitHub metrics</a> · <a href="#open-source">Contributions</a> · <a href="#links">Links</a></p>
-</div>
-
----
-
 <a id="about-me"></a>
-## 👋 About me
-
-- 🛠️ **Current focus:** AI agents, developer tools, and practical software engineering.
-- 🔎 **Open-source approach:** Start with a reproducible issue, make a focused fix, and add regression coverage where possible.
-- 📚 **How I learn:** Read existing code and design decisions, then test my understanding by solving real problems.
-
----
-
-<a id="github-activity"></a>
-## 📊 GitHub activity
+<p align="center">
+  <a href="https://jun516.github.io/Jun516/doodle/?lang=en#draw">
+    <picture>
+    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Jun516/Jun516/main/assets/doodle/mobile-dark-en.png" />
+    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Jun516/Jun516/main/assets/doodle/mobile-light-en.png" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Jun516/Jun516/main/assets/doodle/hello-dark-en.png" />
+    <img src="./assets/doodle/hello-light-en.png" width="100%" alt="Hey, I’m Qiu! I build AI agents and developer tools, with a focus on sandbox isolation, tool calls and long-term memory. Open the sketch pad." />
+    </picture>
+  </a>
+</p>
 
 <p align="center">
-  <a href="https://jun516.github.io/Jun516/"><img src="https://img.shields.io/badge/OPEN_SOURCE_OBSERVATORY-Interactive_Dashboard-17364A?style=for-the-badge&logo=github&logoColor=8DDFE7" alt="Explore the interactive open-source dashboard" /></a>
+  <a href="https://jun516.github.io/Jun516/doodle/?lang=en">Sketchbook</a> &nbsp;·&nbsp;
+  <a href="https://github.com/Jun516?tab=repositories">Repositories</a> &nbsp;·&nbsp;
+  <a href="https://jun516.github.io/Jun516/">Dashboard</a> &nbsp;·&nbsp;
+  <a href="https://github.com/Jun516">简体中文</a>
 </p>
-<p align="center"><sub>🌌 <a href="https://jun516.github.io/Jun516/">Explore the interactive profile</a> · Engineering cases and evidence · Search and combined filters · Date drill-down · Project map · Optional subtle particles</sub></p>
-
-<p align="center">
-  <img src="./profile-summary-card-output/github/0-profile-details.svg" width="700" alt="GitHub activity trend over the last year for Jun516" />
-</p>
-<p align="center">
-  <img src="./profile-summary-card-output/github/1-repos-per-language.svg" width="340" alt="Programming language breakdown by repository" />
-  &nbsp;
-  <img src="./profile-summary-card-output/github/2-most-commit-language.svg" width="340" alt="Programming language breakdown by commits" />
-</p>
-<p align="center">
-  <img src="./assets/metrics/contribution-overview.svg" width="700" alt="Annual contribution activity distribution across commits, pull requests, issues, and code reviews" />
-</p>
-<p><sub>Annual trend and donut charts: <a href="https://github.com/vn7n24fzkq/github-profile-summary-cards">GitHub Profile Summary Cards</a>. The four-axis chart uses GitHub GraphQL contribution counts. These visualizations reflect accessible GitHub activity, not technical proficiency or the number of merged PRs.</sub></p>
-<h3 align="center">PR status & contribution calendar</h3>
-<p align="center">
-  <a href="https://github.com/lowlighter/metrics"><img src="./assets/metrics/profile.svg" width="520" alt="GitHub Metrics: open and merged pull requests, contribution calendar" /></a>
-</p>
-<sub>PR status and contribution calendar are generated by <a href="https://github.com/lowlighter/metrics">lowlighter/metrics</a> and refreshed regularly. Activity data comes from GitHub and may update with a delay.</sub>
-
----
 
 <a id="open-source"></a>
-## 🧩 Open-source contributions
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Jun516/Jun516/main/assets/doodle/contributions-dark-en.png" />
+    <img src="./assets/doodle/contributions-light-en.png" width="189" alt="Open source" />
+    </picture>
+</p>
+
+<p align="center">
+  <a href="https://jun516.github.io/Jun516/doodle/?lang=en#note-7782"><img src="./assets/doodle/deerflow-en.png" width="264" alt="DeerFlow #7782 · Why did saying “hello” start a sandbox?" /></a>
+  <a href="https://jun516.github.io/Jun516/doodle/?lang=en#note-15181"><img src="./assets/doodle/qwen-en.png" width="264" alt="Qwen Code #15181 · Why did a batch check disagree with a dry run?" /></a>
+  <a href="https://jun516.github.io/Jun516/doodle/?lang=en#note-2257"><img src="./assets/doodle/opensandbox-en.png" width="264" alt="OpenSandbox #2257 · Should a failed disk scan report zero bytes?" /></a>
+</p>
+
+<details>
+<summary>All contributions by repository</summary>
 
 <!-- CONTRIBUTIONS:START -->
 <p>
@@ -179,13 +147,66 @@
 </details>
 <!-- CONTRIBUTIONS:END -->
 
-<p align="right"><sub><a href="https://github.com/Jun516/Jun516/actions/workflows/refresh-contributions.yml">Automated updates</a> · <a href="https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3AJun516">All merged PRs</a></sub></p>
+</details>
 
----
+<a id="projects"></a>
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Jun516/Jun516/main/assets/doodle/projects-dark-en.png" />
+    <img src="./assets/doodle/projects-light-en.png" width="139" alt="Projects" />
+    </picture>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Jun516/RepoPilot"><img src="./assets/doodle/repopilot-en.png" width="398" alt="RepoPilot · Explore an unfamiliar codebase with a dependency map and source links." /></a>
+  <a href="https://github.com/Jun516/FinMate"><img src="./assets/doodle/finmate-en.png" width="398" alt="FinMate · Compare holdings, set alerts and record your decisions." /></a>
+</p>
+
+<p align="center">
+  <a href="https://repopilot-z5tgpx7srge.qoder.zone">Try RepoPilot</a> &nbsp;·&nbsp;
+  <a href="https://finmate.socialqiu.top">FinMate sample demo</a>
+</p>
+
+<a id="github-activity"></a>
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Jun516/Jun516/main/assets/doodle/calendar-dark-en.png" />
+    <img src="./assets/doodle/calendar-light-en.png" width="131" alt="Activity" />
+    </picture>
+</p>
+
+<p align="center">
+  <a href="https://jun516.github.io/Jun516/doodle/?lang=en#calendar"><img src="https://jun516.github.io/Jun516/doodle/calendar.svg" width="100%" alt="GitHub contributions over six months. Open the interactive calendar for the full year." /></a>
+</p>
+
+<details>
+<summary>Annual activity, languages and pull request status</summary>
+
+<p align="center">
+  <img src="./profile-summary-card-output/github/0-profile-details.svg" width="700" alt="GitHub activity trend over the last year for Jun516" />
+</p>
+<p align="center">
+  <img src="./profile-summary-card-output/github/1-repos-per-language.svg" width="340" alt="Programming language breakdown by repository" />
+  &nbsp;
+  <img src="./profile-summary-card-output/github/2-most-commit-language.svg" width="340" alt="Programming language breakdown by commits" />
+</p>
+<p align="center">
+  <img src="./assets/metrics/contribution-overview.svg" width="700" alt="Annual contribution activity distribution across commits, pull requests, issues, and code reviews" />
+</p>
+<p><sub>Annual trend and donut charts: <a href="https://github.com/vn7n24fzkq/github-profile-summary-cards">GitHub Profile Summary Cards</a>. The four-axis chart uses GitHub GraphQL contribution counts. These visualizations reflect accessible GitHub activity, not technical proficiency or the number of merged PRs.</sub></p>
+<h3 align="center">PR status & contribution calendar</h3>
+<p align="center">
+  <a href="https://github.com/lowlighter/metrics"><img src="./assets/metrics/profile.svg" width="520" alt="GitHub Metrics: open and merged pull requests, contribution calendar" /></a>
+</p>
+<sub>PR status and contribution calendar are generated by <a href="https://github.com/lowlighter/metrics">lowlighter/metrics</a> and refreshed regularly. Activity data comes from GitHub and may update with a delay.</sub>
+
+</details>
 
 <a id="links"></a>
-## 🔗 Links
-
-<p><a href="https://github.com/Jun516?tab=repositories">Repositories</a> · <a href="https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3AJun516">Merged PRs</a> · <a href="https://hub.xerj.org/contributors/Jun516">XERJ contributor profile</a></p>
+<p align="center">
+  <a href="https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3AJun516">All merged PRs</a> &nbsp;·&nbsp;
+  <a href="https://hub.xerj.org/contributors/Jun516">XERJ profile</a> &nbsp;·&nbsp;
+  <a href="https://github.com/Jun516/Jun516/actions/workflows/refresh-contributions.yml">Refresh history</a>
+</p>
 
 <!-- Contribution entries between markers are maintained by scripts/update_contributions.py. -->

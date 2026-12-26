@@ -1,73 +1,38 @@
-<p align="center">
-  <a href="./README.md"><img src="https://img.shields.io/badge/%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-%E5%BD%93%E5%89%8D-2563EB?style=flat-square" alt="简体中文（当前）" /></a>
-  <a href="./README.en.md"><img src="https://img.shields.io/badge/English-Switch-64748B?style=flat-square" alt="Switch to English" /></a>
-</p>
-<div align="center">
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=42&duration=3200&pause=1100&color=E6EDF3&center=true&vCenter=true&repeat=true&width=850&height=104&lines=Hi%2C+I%27m+Qiu;Building+AI+Agents;Contributing+to+Open+Source" />
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=42&duration=3200&pause=1100&color=24292F&center=true&vCenter=true&repeat=true&width=850&height=104&lines=Hi%2C+I%27m+Qiu;Building+AI+Agents;Contributing+to+Open+Source" width="850" alt="Animated introduction: Hi, I'm Qiu · Building AI Agents · Contributing to Open Source" />
-  </picture>
-</p>
-<p><strong>AI Agent Engineer · Open-Source Contributor · Systems &amp; Developer Tooling</strong></p>
-<p>Building reliable agent harnesses, sandboxes, MCP tooling, and persistent memory systems — 34+ merged PRs across open-source AI infrastructure.</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/AI_Agents-475569?style=flat-square" alt="AI Agents" />
-</p> <p align="center"><code>Python</code> · <code>TypeScript</code> · <code>Rust</code> · <code>AI Agents</code> · <code>MCP</code> · <code>Sandbox</code> · <code>Agent Memory</code> · <strong>34+ Merged PRs</strong></p>
-<p align="center">
-  <a href="https://hub.xerj.org/contributors/Jun516"><img src="https://hub.xerj.org/contributors/Jun516/badge.svg" alt="XERJ Corpus Hub contributor" /></a>
-</p>
-<p><a href="#about-me">关于我</a> · <a href="#github-activity">GitHub 数据</a> · <a href="#open-source">开源贡献</a> · <a href="#links">相关链接</a></p>
-</div>
-
----
-
 <a id="about-me"></a>
-## Engineering Focus
-- **Focus:** Agent runtimes, sandbox execution isolation, MCP tooling, and persistent agent memory.
-- **Approach:** Root-cause debugging, minimal targeted fixes, and regression tests across Python, TypeScript, and Rust.
-## Selected Engineering Work
-- **bytedance/deer-flow** (bytedance/deer-flow#7782) — Deferred fresh AIO skill-policy acquisition in the agent sandbox runtime.
-- **QwenLM/qwen-code** (QwenLM/qwen-code#15181) — Reported provider-specific output budgets in batch readiness checks.
-- **opensandbox-group/OpenSandbox** (opensandbox-group/OpenSandbox#2257) — Omitted invalid upper usage metrics on execd scan errors.
-- **xerj-org/xerj** (xerj-org/xerj#2845) — Enforced raw request byte limits on field-report ingestion.
-
----
-
-<a id="github-activity"></a>
-## 📊 GitHub 数据
+<p align="center">
+  <a href="https://jun516.github.io/Jun516/doodle/#draw">
+    <picture>
+    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Jun516/Jun516/main/assets/doodle/mobile-dark-zh.png" />
+    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Jun516/Jun516/main/assets/doodle/mobile-light-zh.png" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Jun516/Jun516/main/assets/doodle/hello-dark-zh.png" />
+    <img src="./assets/doodle/hello-light-zh.png" width="100%" alt="嗨，我是 Qiu。我做 AI Agent 和开发者工具，关注沙箱隔离、工具调用和长期记忆。点击打开涂鸦板。" />
+    </picture>
+  </a>
+</p>
 
 <p align="center">
-  <a href="https://jun516.github.io/Jun516/"><img src="https://img.shields.io/badge/OPEN_SOURCE_OBSERVATORY-Interactive_Dashboard-17364A?style=for-the-badge&logo=github&logoColor=8DDFE7" alt="进入交互式开源贡献数据中心" /></a>
+  <a href="https://jun516.github.io/Jun516/doodle/">互动涂鸦本</a> &nbsp;·&nbsp;
+  <a href="https://github.com/Jun516?tab=repositories">所有仓库</a> &nbsp;·&nbsp;
+  <a href="https://jun516.github.io/Jun516/">贡献看板</a> &nbsp;·&nbsp;
+  <a href="https://github.com/Jun516/Jun516/blob/main/README.en.md">English</a>
 </p>
-<p align="center"><sub>🌌 <a href="https://jun516.github.io/Jun516/">进入交互式贡献主页</a> · 工程案例与验证证据 · 搜索与组合筛选 · 日期联动 · 项目星图 · 可关闭的轻量粒子</sub></p>
-
-<p align="center">
-  <img src="./profile-summary-card-output/github/0-profile-details.svg" width="700" alt="GitHub activity trend over the last year for Jun516" />
-</p>
-<p align="center">
-  <img src="./profile-summary-card-output/github/1-repos-per-language.svg" width="340" alt="Programming language breakdown by repository" />
-  &nbsp;
-  <img src="./profile-summary-card-output/github/2-most-commit-language.svg" width="340" alt="Programming language breakdown by commits" />
-</p>
-<p align="center">
-  <img src="./assets/metrics/contribution-overview.svg" width="700" alt="Annual contribution activity distribution across commits, pull requests, issues, and code reviews" />
-</p>
-<p><sub>年度趋势与语言环形图来自 <a href="https://github.com/vn7n24fzkq/github-profile-summary-cards">GitHub Profile Summary Cards</a>；四方向分布图来自 GitHub GraphQL 年度贡献分类。它们反映可访问的 GitHub 活动，不代表技能熟练度，PR 总数也不等于已合并 PR 数。</sub></p>
-<h3 align="center">PR 状态与贡献日历</h3>
-<p align="center">
-  <a href="https://github.com/lowlighter/metrics"><img src="./assets/metrics/profile.svg" width="520" alt="GitHub Metrics: open and merged pull requests, contribution calendar" /></a>
-</p>
-<sub>PR 状态与贡献日历由 <a href="https://github.com/lowlighter/metrics">lowlighter/metrics</a> 生成并定期更新。数据来自 GitHub，可能存在更新延迟。</sub>
-
----
 
 <a id="open-source"></a>
-## 🧩 开源贡献
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Jun516/Jun516/main/assets/doodle/contributions-dark-zh.png" />
+    <img src="./assets/doodle/contributions-light-zh.png" width="248" alt="开源贡献" />
+    </picture>
+</p>
+
+<p align="center">
+  <a href="https://jun516.github.io/Jun516/doodle/#note-7782"><img src="./assets/doodle/deerflow-zh.png" width="264" alt="DeerFlow #7782 · 为什么只说一句「你好」，Agent 就要启动沙箱？" /></a>
+  <a href="https://jun516.github.io/Jun516/doodle/#note-15181"><img src="./assets/doodle/qwen-zh.png" width="264" alt="Qwen Code #15181 · 批处理预检和实际请求的输出上限为什么不同？" /></a>
+  <a href="https://jun516.github.io/Jun516/doodle/#note-2257"><img src="./assets/doodle/opensandbox-zh.png" width="264" alt="OpenSandbox #2257 · 扫描失败时，磁盘占用应该显示为 0 吗？" /></a>
+</p>
+
+<details>
+<summary>展开全部贡献项目与合并记录</summary>
 
 <!-- CONTRIBUTIONS:START -->
 <p>
@@ -182,13 +147,66 @@
 </details>
 <!-- CONTRIBUTIONS:END -->
 
-<p align="right"><sub><a href="https://github.com/Jun516/Jun516/actions/workflows/refresh-contributions.yml">自动更新记录</a> · <a href="https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3AJun516">查看全部已合并 PR</a></sub></p>
+</details>
 
----
+<a id="projects"></a>
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Jun516/Jun516/main/assets/doodle/projects-dark-zh.png" />
+    <img src="./assets/doodle/projects-light-zh.png" width="216" alt="个人项目" />
+    </picture>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Jun516/RepoPilot"><img src="./assets/doodle/repopilot-zh.png" width="398" alt="RepoPilot · 通过依赖地图和源码阅读陌生仓库" /></a>
+  <a href="https://github.com/Jun516/FinMate"><img src="./assets/doodle/finmate-zh.png" width="398" alt="FinMate · 对比持仓、设置提醒并记录判断" /></a>
+</p>
+
+<p align="center">
+  <a href="https://repopilot-z5tgpx7srge.qoder.zone">体验 RepoPilot</a> &nbsp;·&nbsp;
+  <a href="https://finmate.socialqiu.top">查看 FinMate 示例</a>
+</p>
+
+<a id="github-activity"></a>
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Jun516/Jun516/main/assets/doodle/calendar-dark-zh.png" />
+    <img src="./assets/doodle/calendar-light-zh.png" width="213" alt="贡献日历" />
+    </picture>
+</p>
+
+<p align="center">
+  <a href="https://jun516.github.io/Jun516/doodle/#calendar"><img src="https://jun516.github.io/Jun516/doodle/calendar.svg" width="100%" alt="近半年 GitHub 贡献日历，点击切换半年或全年视图" /></a>
+</p>
+
+<details>
+<summary>查看年度趋势、编程语言分布与 PR 状态</summary>
+
+<p align="center">
+  <img src="./profile-summary-card-output/github/0-profile-details.svg" width="700" alt="GitHub activity trend over the last year for Jun516" />
+</p>
+<p align="center">
+  <img src="./profile-summary-card-output/github/1-repos-per-language.svg" width="340" alt="Programming language breakdown by repository" />
+  &nbsp;
+  <img src="./profile-summary-card-output/github/2-most-commit-language.svg" width="340" alt="Programming language breakdown by commits" />
+</p>
+<p align="center">
+  <img src="./assets/metrics/contribution-overview.svg" width="700" alt="Annual contribution activity distribution across commits, pull requests, issues, and code reviews" />
+</p>
+<p><sub>年度趋势与语言环形图来自 <a href="https://github.com/vn7n24fzkq/github-profile-summary-cards">GitHub Profile Summary Cards</a>；四方向分布图来自 GitHub GraphQL 年度贡献分类。它们反映可访问的 GitHub 活动，不代表技能熟练度，PR 总数也不等于已合并 PR 数。</sub></p>
+<h3 align="center">PR 状态与贡献日历</h3>
+<p align="center">
+  <a href="https://github.com/lowlighter/metrics"><img src="./assets/metrics/profile.svg" width="520" alt="GitHub Metrics: open and merged pull requests, contribution calendar" /></a>
+</p>
+<sub>PR 状态与贡献日历由 <a href="https://github.com/lowlighter/metrics">lowlighter/metrics</a> 生成并定期更新。数据来自 GitHub，可能存在更新延迟。</sub>
+
+</details>
 
 <a id="links"></a>
-## 🔗 相关链接
-
-<p><a href="https://github.com/Jun516?tab=repositories">项目仓库</a> · <a href="https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3AJun516">已合并 PR</a> · <a href="https://hub.xerj.org/contributors/Jun516">XERJ 贡献者主页</a></p>
+<p align="center">
+  <a href="https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3AJun516">全部已合并 PR</a> &nbsp;·&nbsp;
+  <a href="https://hub.xerj.org/contributors/Jun516">XERJ 贡献者主页</a> &nbsp;·&nbsp;
+  <a href="https://github.com/Jun516/Jun516/actions/workflows/refresh-contributions.yml">自动更新记录</a>
+</p>
 
 <!-- Contribution entries between markers are maintained by scripts/update_contributions.py. -->
